@@ -1,0 +1,11 @@
+{
+  "name": "kbs-project",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n \"backend,frontend\" -c \"bgBlue.bold,bgGreen.bold\" \"uvicorn api:app --app-dir backend --reload --port 8000\" \"npm --prefix frontend run dev\"",
+    "install:frontend": "npm --prefix frontend install"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

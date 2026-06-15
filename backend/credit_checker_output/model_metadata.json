@@ -1,0 +1,77 @@
+{
+  "model_type": "GradientBoosting",
+  "threshold": 0.16139359052989447,
+  "fbeta_threshold": 0.15188048230942883,
+  "cost_fn": 5.0,
+  "cost_fp": 1.0,
+  "roc_auc": 0.9305315946819381,
+  "f1_score": 0.72568093385214,
+  "feature_cols": [
+    "person_age",
+    "person_income",
+    "person_home_ownership",
+    "person_emp_length",
+    "loan_intent",
+    "loan_grade",
+    "loan_amnt",
+    "loan_int_rate",
+    "loan_percent_income",
+    "cb_person_default_on_file",
+    "cb_person_cred_hist_length",
+    "dti_ratio",
+    "income_per_emp_year",
+    "monthly_payment_est",
+    "payment_to_income",
+    "loan_grade_risk",
+    "high_risk_flag"
+  ],
+  "top_features": {
+    "payment_to_income": 0.1881167098986603,
+    "person_home_ownership_RENT": 0.16265150358594183,
+    "loan_grade_risk": 0.12548092009807998,
+    "loan_grade_ord": 0.12264005793970602,
+    "dti_ratio": 0.11461992174846287,
+    "person_income": 0.10715378976233475,
+    "loan_intent_DEBTCONSOLIDATION": 0.038757379851139126,
+    "loan_intent_MEDICAL": 0.031687361954155634,
+    "person_emp_length": 0.03037750177863945,
+    "person_home_ownership_OWN": 0.016167653035291038
+  },
+  "shap_importance": {
+    "dti_ratio": 1.053243411188771,
+    "person_income": 0.4824511006047942,
+    "loan_grade_ord": 0.376808404053964,
+    "loan_grade_risk": 0.31686451640573,
+    "payment_to_income": 0.2828730423387268,
+    "person_home_ownership_OWN": 0.2811262264928793,
+    "person_home_ownership_RENT": 0.2756142994561504,
+    "loan_intent_VENTURE": 0.2581145513040531,
+    "loan_percent_income": 0.2408592810873787,
+    "monthly_payment_est": 0.1713672626491859
+  },
+  "ablation": {
+    "ml_only": {
+      "F1": 0.72568093385214,
+      "Precision": 0.6517181129877694,
+      "Recall": 0.8185808339429408,
+      "FP": 598,
+      "FN": 248,
+      "FP_rate": 0.11924227318043483,
+      "ROC-AUC": 0.9305315946819381
+    },
+    "hybrid": {
+      "F1": 0.7245063127225639,
+      "Precision": 0.6498257839721254,
+      "Recall": 0.8185808339429408,
+      "FP": 603,
+      "FN": 248,
+      "FP_rate": 0.1202392821535154
+    },
+    "ko_count": 130,
+    "ko_precision": 0.8461538461473374
+  },
+  "trained_at": "2026-04-23T17:36:12.741831",
+  "train_size": 20421,
+  "val_size": 5106,
+  "test_size": 6382
+}

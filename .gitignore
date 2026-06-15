@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Model artifacts & data
+*.pkl
+*.csv
+
+# Claude
+CLAUDE.md
+.claude/
+skills-lock.json
+
+# Node
+node_modules/
+dist/
+dist-ssr
+
+# Logs
+*.log
+npm-debug.log*
+
+# Images
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+*.webp
+*.ico
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.sw?
+
+# Environment
+.env
+.env.local
+.env.*.local
